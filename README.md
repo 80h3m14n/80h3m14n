@@ -1,6 +1,6 @@
 <h1 style="text-align: center;">About Me</h1>                                             
 
-A tech enthusiast and cybersecurity hobbyist.
+Security engineer & researcher: Building security tools, researching vulnerabilities, analysing software, and helping developers build more secure systems.
 
 <img src="images/80h3m14n-animated.svg" alt="80h3m14n hacker banner" />
 
